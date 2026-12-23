@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="shared_title">Khám phá</string>
+    <string name="shared_open">Khám phá màn hình khóa được chia sẻ</string>
+    <string name="shared_summary">Màn hình khóa và đồng hồ do người khác tạo. Thêm một mẫu rồi tùy chỉnh theo ý bạn.</string>
+    <string name="shared_search">Tìm thiết kế</string>
+    <string name="shared_search_clear">Xóa tìm kiếm</string>
+    <string name="shared_all">Tất cả</string>
+    <string name="shared_sort_newest">Mới nhất</string>
+    <string name="shared_sort_downloads">Tải nhiều nhất</string>
+    <string name="shared_sort_stars">Nhiều sao nhất</string>
+    <string name="shared_star">Gắn sao</string>
+    <string name="shared_starred">Đã gắn sao</string>
+    <string name="shared_star_count">%1$s · %2$s</string>
+    <string name="shared_counts_description">%1$s, %2$s, %3$s</string>
+    <plurals name="shared_downloads">
+        <item quantity="other">%1$s lượt tải</item>
+    </plurals>
+    <plurals name="shared_stars">
+        <item quantity="other">%1$s sao</item>
+    </plurals>
+    <string name="shared_kind_lock_screen">Màn hình khóa</string>
+    <string name="shared_kind_clock">Đồng hồ</string>
+    <string name="shared_kind_clock_summary">Thêm đồng hồ này vào một bản sao màn hình khóa hiện tại của bạn.</string>
+    <string name="shared_author">bởi %1$s</string>
+    <string name="shared_design_description">%1$s bởi %2$s</string>
+    <string name="shared_design_added">Đã thêm</string>
+    <string name="shared_add">Thêm</string>
+    <string name="shared_adding">Đang thêm…</string>
+    <string name="shared_view">Xem</string>
+    <string name="shared_added">Đã thêm vào màn hình khóa của bạn</string>
+    <string name="shared_unlock">Mở khóa điện thoại để thêm thiết kế</string>
+    <string name="shared_retry">Thử lại</string>
+    <string name="shared_offline">Không thể làm mới. Đang hiện các thiết kế đã lưu.</string>
+    <string name="shared_error_title">Không thể tải thiết kế</string>
+    <string name="shared_error_summary">Kiểm tra kết nối internet rồi thử lại.</string>
+    <string name="shared_unsupported_title">Cần cập nhật</string>
+    <string name="shared_unsupported_summary">Các thiết kế này cần phiên bản ROM mới hơn.</string>
+    <string name="shared_empty_title">Chưa có thiết kế nào</string>
+    <string name="shared_empty_summary">Hãy là người đầu tiên chia sẻ màn hình khóa.</string>
+    <string name="shared_no_results">Không có thiết kế nào khớp với tìm kiếm</string>
+    <plurals name="shared_hidden">
+        <item quantity="other">%1$d thiết kế cần phiên bản ROM mới hơn.</item>
+    </plurals>
+    <string name="shared_add_error">Không thể thêm thiết kế này. Kiểm tra kết nối và bộ nhớ trống. Kho phông chữ cũng chỉ lưu tối đa 32 phông.</string>
+    <string name="shared_share">Chia sẻ thiết kế của bạn</string>
+    <string name="shared_share_summary">Vuốt xuống trên màn hình khóa để lưu thành tệp, sau đó làm theo các bước trên GitHub để gửi.\n\nTệp bao gồm ảnh nền, văn bản tùy chỉnh, hình ảnh và phông chữ của bạn. Mọi người đều có thể xem và tải xuống, vì vậy chỉ chia sẻ những gì bạn tự tạo hoặc được phép chia sẻ.</string>
+    <string name="shared_share_continue">Mở hướng dẫn</string>
+</resources>

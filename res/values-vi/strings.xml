@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+     SPDX-FileCopyrightText: 2026 Lunaris-AOSP
+     SPDX-License-Identifier: Apache-2.0
+--><resources>
+    <string name="lock_settings">Cài đặt màn hình khóa</string>
+    <string name="apply_change">Áp dụng</string>
+    <string name="slider_decrease">Giảm %1$s</string>
+    <string name="slider_increase">Tăng %1$s</string>
+    <string name="gallery_applied">Đã áp dụng màn hình khóa</string>
+    <string name="clock_style_in_gallery">Kiểu đồng hồ</string>
+    <string name="clock_style_in_gallery_summary">Chỉnh kiểu, màu sắc và kích thước cho từng màn hình khóa trong mục Tùy chỉnh</string>
+    <string name="notifications_above_clock_title">Thông báo trên đồng hồ</string>
+    <string name="notifications_above_clock_summary">Hiện thông báo gần phía trên màn hình khóa, đè lên đồng hồ tùy chỉnh để không bị đẩy khỏi màn hình</string>
+    <string name="depth_in_gallery">Bật chiều sâu cho hình nền hiện tại tại đây hoặc cho màn hình khóa ảnh đã lưu trong Tùy chỉnh. Vị trí và độ mờ áp dụng cho mọi hình nền chiều sâu.</string>
+    <string name="credits_title">Ghi công</string>
+    <string name="credits_wallwidgy">Hình nền từ WallWidgy</string>
+    <string name="credits_gallery">Thư viện màn hình khóa kiểu iOS từ PenguinOS</string>
+    <string name="credits_singularity">Cài đặt màn hình khóa từ Singularity</string>
+    <string name="credits_ax_blur">Hiệu ứng kính mờ từ ax_blur của AxionOS</string>
+    <string name="clock_font_default">Mặc định</string>
+    <string name="clock_digit_alignment_title">Căn chỉnh chữ số</string>
+    <string name="clock_digit_alignment_font">Theo khoảng cách phông</string>
+    <string name="clock_digit_alignment_center">Căn giữa chữ số</string>
+    <string name="clock_digit_alignment_edges">Cố định cạnh ngoài</string>
+    <string name="depthwall_extract_unavailable">Trình tách chủ thể của Cài đặt không khả dụng</string>
+    <string name="depthwall_subject_save_failed">Không thể lưu ảnh chủ thể. Ảnh cũ vẫn được giữ nguyên.</string>
+    <string name="depthwall_apply_failed">Đã áp dụng hình nền nhưng chưa tách xong chiều sâu. Hãy thử lại trong cài đặt Hình nền chiều sâu.</string>
+    <string name="gallery_apply_failed">Không thể áp dụng hình nền. Vui lòng thử lại.</string>
+    <string name="depth_wallpaper_offset_x_title">Vị trí ngang của chủ thể</string>
+    <string name="depth_wallpaper_offset_y_title">Vị trí dọc của chủ thể</string>
+    <string name="custom_clock_rotation_title">Góc xoay đồng hồ</string>
+    <string name="clock_tilt_x_title">Nghiêng theo trục ngang</string>
+    <string name="clock_tilt_y_title">Nghiêng theo trục dọc</string>
+    <string name="clock_parallax_title">Nghiêng thị sai 3D</string>
+    <string name="clock_parallax_summary">Nghiêng nhẹ đồng hồ theo chuyển động điện thoại. Tắt trên Always On Display.</string>
+    <string name="clock_parallax_intensity_title">Cường độ nghiêng 3D</string>
+    <string name="lock_screen_custom_clock_hyper_blur_title">Pha màu làm mờ</string>
+    <string name="wallpaper_colour_hex">Mã màu Hex (RRGGBB)</string>
+    <string name="gallery_clock_colour_hex">Mã màu Hex (RRGGBB hoặc AARRGGBB)</string>
+    <string name="depthwall_extracting_toast">Đang tách chủ thể khỏi hình nền…</string>
+</resources>

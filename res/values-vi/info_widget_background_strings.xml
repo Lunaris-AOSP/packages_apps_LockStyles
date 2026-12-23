@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="info_background_title">Nền widget thông tin</string>
+    <string name="info_background_design">Thiết kế gốc</string>
+    <string name="info_background_ax_blur">AX blur</string>
+    <string name="info_background_liquid_glass">Liquid Glass</string>
+    <string name="info_background_glass_help">Tinh chỉnh hiệu ứng kính trên thẻ widget. Màu phủ theo màu widget của bạn. Áp dụng cho cả bố cục hai hàng và tự do.</string>
+</resources>

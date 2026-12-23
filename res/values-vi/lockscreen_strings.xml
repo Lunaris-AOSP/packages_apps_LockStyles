@@ -1,0 +1,319 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!--
+     Lock screen settings strings, moved from Singularity (packages/apps/Singularity).
+     SPDX-FileCopyrightText: 2016-2026 crDroid Android Project
+     SPDX-FileCopyrightText: 2023-2024 The risingOS Android Project
+     SPDX-FileCopyrightText: 2024-2026 Lunaris AOSP
+     SPDX-License-Identifier: Apache-2.0
+--><resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="lockscreen_media_art_filter_entries">
+        <item>Không có</item>
+        <item>Làm mờ</item>
+        <item>Đen trắng</item>
+        <item>Nâu cổ điển (Sepia)</item>
+        <item>Phủ màu tùy chỉnh</item>
+        <item>Đảo ngược màu</item>
+        <item>Đen trắng + Làm mờ</item>
+        <item>Hiệu ứng khảm/pixel</item>
+    </string-array>
+    <string-array name="lockscreen_media_art_filter_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+    </string-array>
+    <string-array name="lockscreen_widgets_style_entries">
+        <item>@string/lockscreen_widgets_style1</item>
+        <item>@string/lockscreen_widgets_style2</item>
+        <item>@string/lockscreen_widgets_style3</item>
+        <item>@string/lockscreen_widgets_style4</item>
+        <item>@string/lockscreen_widgets_style5</item>
+        <item>@string/lockscreen_widgets_style6</item>
+    </string-array>
+    <string-array name="nowplaying_icon_style_entries">
+        <item>Tắt</item>
+        <item>Biểu tượng ứng dụng</item>
+        <item>Biểu tượng nốt nhạc</item>
+    </string-array>
+    <string-array name="udfps_icon_type_entries">
+        <item>Biểu tượng có sẵn</item>
+        <item>Biểu tượng tùy chỉnh</item>
+    </string-array>
+    <string-array name="widget_entries">
+        <item>@string/status_bar_date_none</item>
+     	<item>@string/calculator</item>
+     	<item>@string/media</item>
+     	<item>@string/clock_timer</item>
+        <item>@string/torch</item>
+        <item>@string/weather</item>
+        <item>@string/wifi</item>
+        <item>@string/data</item>
+        <item>@string/ringer</item>
+        <item>@string/bt</item>
+        <item>@string/hotspot</item>
+        <item>@string/wallet</item>
+        <item>@string/qr_scanner</item>
+    </string-array>
+    <string-array name="widget_values">
+     	<item>none</item>
+     	<item>calculator</item>
+     	<item>media</item>
+     	<item>timer</item>
+        <item>torch</item>
+        <item>weather</item>
+        <item>wifi</item>
+        <item>data</item>
+        <item>ringer</item>
+        <item>bt</item>
+        <item>hotspot</item>
+        <item>wallet</item>
+        <item>qrscanner</item>
+    </string-array>
+    <string name="accent_color">Màu nhấn</string>
+    <string name="aod_brightness_title">Độ sáng AOD</string>
+    <string name="bt">Bluetooth</string>
+    <string name="calculator">Máy tính</string>
+    <string name="clock_album_art_color_summary">Lấy màu đồng hồ từ bìa album khi đang phát nhạc</string>
+    <string name="clock_album_art_color_title">Đồng hồ theo màu bìa album</string>
+    <string name="clock_size_summary">Điều chỉnh tỷ lệ đồng hồ màn hình khóa (50–150%)</string>
+    <string name="clock_size_title">Kích thước đồng hồ</string>
+    <string name="clock_timer">Đồng hồ/Hẹn giờ</string>
+    <string name="custom_clock_weather_summary">Hiện thời tiết trên đồng hồ màn hình khóa tùy chỉnh</string>
+    <string name="custom_clock_weather_title">Thời tiết màn hình khóa</string>
+    <string name="custom_color">Màu tùy chỉnh</string>
+    <string name="custom_color_summary">Tùy chỉnh màu cho một số kiểu đồng hồ</string>
+    <string name="custom_widgets1">Widget nhỏ 1</string>
+    <string name="custom_widgets2">Widget nhỏ 2</string>
+    <string name="custom_widgets3">Widget nhỏ 3</string>
+    <string name="custom_widgets4">Widget nhỏ 4</string>
+    <string name="data">Dữ liệu</string>
+    <string name="default_value">Mặc định</string>
+    <string name="depth_wallpaper_bottom_fade_summary">Làm mờ dần phần dưới hình nền</string>
+    <string name="depth_wallpaper_bottom_fade_title">Mờ dần phía dưới</string>
+    <string name="depth_wallpaper_bottom_inset_summary">Chỉnh khoảng lùi phía dưới của hình nền</string>
+    <string name="depth_wallpaper_bottom_inset_title">Khoảng lùi phía dưới</string>
+    <string name="depth_wallpaper_fade_curve_summary">Chỉnh đường cong mờ dần của hình nền</string>
+    <string name="depth_wallpaper_fade_curve_title">Đường cong mờ dần</string>
+    <string name="depthwall_auto_subject_summary">Tự tách chủ thể khỏi hình nền cho hiệu ứng chiều sâu</string>
+    <string name="depthwall_auto_subject_title">Tự tách chủ thể hình nền chiều sâu</string>
+    <string name="depthwall_clear_subject_summary">Xóa ảnh chủ thể đã tách hoặc chọn thủ công</string>
+    <string name="depthwall_clear_subject_title">Xóa ảnh chủ thể</string>
+    <string name="depthwall_extract_now_summary">Tách chủ thể từ hình nền ngay lập tức (đặt hình nền riêng cho màn hình khóa)</string>
+    <string name="depthwall_extract_now_title">Tách chủ thể ngay</string>
+    <string name="depthwall_file_header_select_summary">Chọn ảnh PNG chủ thể nền trong suốt cùng kích thước và vị trí với hình nền.</string>
+    <string name="depthwall_file_header_select_title">Chọn chủ thể hình nền chiều sâu</string>
+    <string name="depthwall_spatial_effect_summary">Tạo chiều sâu và phối cảnh khi nghiêng điện thoại. Có thể mất một lúc để chuẩn bị hình nền mới.</string>
+    <string name="depthwall_spatial_effect_title">Hiệu ứng không gian 3D</string>
+    <string name="depthwall_spatial_sensitivity_summary">Chỉnh biên độ chuyển động của hiệu ứng 3D</string>
+    <string name="depthwall_spatial_sensitivity_title">Độ nhạy hiệu ứng 3D</string>
+    <string name="depthwall_footer_text">
+        Đặt chủ thể hình nền đè lên đồng hồ màn hình khóa và tạo hiệu ứng không gian.\n\n1. Đặt một hình nền tĩnh.\n2. Chọn ảnh PNG chủ thể nền trong suốt cùng kích thước và vị trí với hình nền.\n3. Bật Hiệu ứng không gian 3D và chờ giây lát để chuẩn bị hình nền mới.\n4. Nghiêng điện thoại để xem góc nhìn thay đổi. Điều chỉnh độ nhạy, độ mờ và vị trí theo ý muốn.
+    </string>
+    <string name="depthwall_wallpaper_enabled_summary">Bật hình nền chiều sâu phong cách iOS. Cần có ảnh chủ thể.</string>
+    <string name="depthwall_wallpaper_enabled_title">Hình nền chiều sâu</string>
+    <string name="depthwall_wallpaper_opacity_title">Độ mờ hình nền chiều sâu</string>
+    <string name="dynamic_bar_keyguard_music_pill">Thanh nhạc viên thuốc trên màn hình khóa</string>
+    <string name="dynamic_bar_keyguard_music_pill_summary">Hiện trình phát nhạc dạng viên thuốc trên màn hình khóa</string>
+    <string name="enable">Bật</string>
+    <string name="enable_fingerprint_ripple_effect_summary">Hiện hiệu ứng gợn sóng khi mở khóa bằng vân tay</string>
+    <string name="enable_fingerprint_ripple_effect_title">Hiệu ứng gợn sóng</string>
+    <string name="fp_error_vibrate_summary">Rung khi xác thực vân tay thất bại</string>
+    <string name="fp_error_vibrate_title">Rung khi lỗi vân tay</string>
+    <string name="fp_success_vibrate_summary">Rung khi xác thực vân tay thành công</string>
+    <string name="fp_success_vibrate_title">Rung khi nhận vân tay</string>
+    <string name="gestures_title">Cử chỉ</string>
+    <string name="hotspot">Điểm phát sóng</string>
+    <string name="keyguard_affordance_single_tap_summary">Kích hoạt phím tắt màn hình khóa chỉ bằng một chạm</string>
+    <string name="keyguard_affordance_single_tap_title">Chạm một lần phím tắt màn hình khóa</string>
+    <string name="keyguard_scrim_transparent_summary">Ẩn lớp làm tối hình nền trên màn hình khóa</string>
+    <string name="keyguard_scrim_transparent_title">Lớp phủ màn hình khóa trong suốt</string>
+    <string name="kg_user_switcher_enabled_summary">Hiện nút chuyển người dùng khi nhập PIN/mật khẩu</string>
+    <string name="kg_user_switcher_enabled_title">Chuyển đổi người dùng</string>
+    <string name="lock_screen_custom_clock_wobble_on_charge_summary">Hiện hiệu ứng lắc nhẹ đồng hồ khi cắm sạc</string>
+    <string name="lock_screen_custom_clock_wobble_on_charge_title">Hiệu ứng lắc khi sạc</string>
+    <string name="lock_screen_title">Màn hình khóa</string>
+    <string name="lockscreen_battery_info_summary">Hiện thông tin pin khi đang sạc</string>
+    <string name="lockscreen_battery_info_title">Thông tin pin</string>
+    <string name="lockscreen_charging_time_summary">Hiện thời gian sạc còn lại ước tính</string>
+    <string name="lockscreen_charging_time_title">Thời gian sạc trên màn hình khóa</string>
+    <string name="lockscreen_custom_clock_animation_category_title">Hoạt ảnh</string>
+    <string name="lockscreen_custom_clock_aod_anim_summary">Đặt hoạt ảnh AOD cho kiểu đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_aod_anim_title">Hoạt ảnh AOD đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_color_category_title">Màu sắc</string>
+    <string name="lockscreen_custom_clock_color_mode_title">Chế độ màu đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_frame_margin_start_summary">Chỉnh chiều rộng đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_frame_margin_start_title">Chiều rộng đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_frame_margin_top_summary">Chỉnh chiều cao đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_frame_margin_top_title">Chiều cao đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_gradient_anchor_y_summary">Điều chỉnh tâm dọc của chuyển sắc</string>
+    <string name="lockscreen_custom_clock_gradient_anchor_y_title">Điểm neo chuyển sắc</string>
+    <string name="lockscreen_custom_clock_gradient_category_title">Chuyển sắc</string>
+    <string name="lockscreen_custom_clock_gradient_enabled_summary">Áp dụng màu chuyển sắc hai tông cho chữ đồng hồ. Ghi đè chế độ màu khác</string>
+    <string name="lockscreen_custom_clock_gradient_enabled_title">Chữ chuyển sắc</string>
+    <string name="lockscreen_custom_clock_gradient_end_title">Màu kết thúc chuyển sắc</string>
+    <string name="lockscreen_custom_clock_gradient_radius_summary">Điều chỉnh độ lan tỏa của chuyển sắc</string>
+    <string name="lockscreen_custom_clock_gradient_radius_title">Độ lan chuyển sắc</string>
+    <string name="lockscreen_custom_clock_gradient_start_title">Màu bắt đầu chuyển sắc</string>
+    <string name="lockscreen_custom_clock_layout_category_title">Kích thước &amp; vị trí</string>
+    <string name="lockscreen_custom_clock_opacity_summary">Chỉnh độ trong suốt của đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_opacity_title">Độ mờ đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_clock_style_info">Đồng hồ tùy chỉnh thay thế đồng hồ AOSP mặc định. Smartspace sẽ bị tắt; bạn có thể bật thời tiết tùy chỉnh để thay thế.</string>
+    <string name="lockscreen_custom_clock_style_summary">Cấu hình kiểu đồng hồ màn hình khóa</string>
+    <string name="lockscreen_custom_clock_style_title">Kiểu đồng hồ tùy chỉnh</string>
+    <string name="lockscreen_custom_image_enabled_title">Ảnh đại diện AOD</string>
+    <string name="lockscreen_custom_image_pick_summary">Chọn ảnh AOD từ thư viện</string>
+    <string name="lockscreen_custom_image_summary">Đặt ảnh AOD tùy chỉnh</string>
+    <string name="lockscreen_custom_image_title">Chọn ảnh AOD</string>
+    <string name="lockscreen_display_widgets_summary">Hiện widget thông tin thiết bị trên màn hình khóa</string>
+    <string name="lockscreen_display_widgets_title">Widget thông tin thiết bị</string>
+    <string name="lockscreen_doubletap_sleep_summary">Chạm đúp lên màn hình khóa để tắt màn hình</string>
+    <string name="lockscreen_doubletap_sleep_title">Chạm để tắt màn hình</string>
+    <string name="lockscreen_emergency_button_summary">Hiện nút gọi khẩn cấp trên màn hình khóa</string>
+    <string name="lockscreen_emergency_button_title">Hiện nút khẩn cấp</string>
+    <string name="lockscreen_enable_power_menu_summary">Cho phép mở menu nguồn khi đang khóa màn hình</string>
+    <string name="lockscreen_enable_power_menu_title">Menu nguồn</string>
+    <string name="lockscreen_interface_category">Giao diện</string>
+    <string name="lockscreen_media_art_blur_level_summary">Mức độ mờ khi áp dụng bộ lọc làm mờ</string>
+    <string name="lockscreen_media_art_blur_level_title">Độ mờ bìa nhạc</string>
+    <string name="lockscreen_media_art_fade_level_summary">Lớp phủ tối giúp chữ dễ đọc hơn</string>
+    <string name="lockscreen_media_art_fade_level_title">Độ tối bìa nhạc</string>
+    <string name="lockscreen_media_art_filter_summary">Chọn bộ lọc hình ảnh cho bìa nhạc</string>
+    <string name="lockscreen_media_art_filter_title">Bộ lọc bìa nhạc</string>
+    <string name="lockscreen_media_art_pixel_size_summary">Chỉnh kích thước pixel cho bìa nhạc trên màn hình khóa</string>
+    <string name="lockscreen_media_art_pixel_size_title">Kích thước pixel bìa nhạc</string>
+    <string name="lockscreen_smartspace_summary">Hiện Google Smartspace khi khả dụng</string>
+    <string name="lockscreen_smartspace_title">Smartspace</string>
+    <string name="lockscreen_weather_category">Thời tiết</string>
+    <string name="lockscreen_weather_humidity_info_summary">Hiện độ ẩm hiện tại theo phần trăm</string>
+    <string name="lockscreen_weather_humidity_info_title">Thông tin độ ẩm</string>
+    <string name="lockscreen_weather_location_summary">Hiện vị trí thời tiết hiện tại</string>
+    <string name="lockscreen_weather_location_title">Vị trí hiện tại</string>
+    <string name="lockscreen_weather_summary">Hiện cập nhật thời tiết hiện tại</string>
+    <string name="lockscreen_weather_text_summary">Hiện tóm tắt tình trạng thời tiết hiện tại</string>
+    <string name="lockscreen_weather_text_title">Tình trạng hiện tại</string>
+    <string name="lockscreen_weather_title">Cập nhật thời tiết</string>
+    <string name="lockscreen_weather_wind_info_summary">Hiện tốc độ và hướng gió hiện tại</string>
+    <string name="lockscreen_weather_wind_info_title">Thông tin gió</string>
+    <string name="lockscreen_widgets_color_mode_title">Chế độ màu widget thông tin</string>
+    <string name="lockscreen_widgets_enabled_summary">Thêm widget lên màn hình khóa</string>
+    <string name="lockscreen_widgets_enabled_title">Bật widget màn hình khóa</string>
+    <string name="lockscreen_widgets_style1">Material Bo tròn</string>
+    <string name="lockscreen_widgets_style2">Material Vuông</string>
+    <string name="lockscreen_widgets_style3">Vuông Trong mờ</string>
+    <string name="lockscreen_widgets_style4">Bo tròn Trong mờ</string>
+    <string name="lockscreen_widgets_style5">Vuông Mờ kính</string>
+    <string name="lockscreen_widgets_style6">Bo tròn Mờ kính</string>
+    <string name="lockscreen_widgets_style_title">Kiểu widget màn hình khóa</string>
+    <string name="lockscreen_widgets_title">Widget</string>
+    <string name="lockscreen_widgets_transparency_summary">Chỉnh độ mờ cho kiểu widget trong mờ</string>
+    <string name="lockscreen_widgets_transparency_title">Độ trong suốt kiểu trong mờ</string>
+    <string name="ls_clock_summary">Đặt kiểu đồng hồ và widget của bạn</string>
+    <string name="ls_clock_title">Đồng hồ màn hình khóa</string>
+    <string name="ls_media_art_summary">Hiện bìa nhạc khi khả dụng</string>
+    <string name="ls_media_art_title">Bìa album nhạc</string>
+    <string name="main_custom_widgets1">Widget lớn 1</string>
+    <string name="main_custom_widgets2">Widget lớn 2</string>
+    <string name="media">Trình phát nhạc</string>
+    <string name="misc_title">Khác</string>
+    <string name="nowplaying_artist_text_size_summary">Cỡ chữ tên nghệ sĩ/album</string>
+    <string name="nowplaying_artist_text_size_title">Cỡ chữ tên nghệ sĩ</string>
+    <string name="nowplaying_color_mode_title">Chế độ màu chữ</string>
+    <string name="nowplaying_compact_style_summary">Hiện trên một dòng với cỡ chữ của tên bài hát</string>
+    <string name="nowplaying_compact_style_title">Kiểu gọn</string>
+    <string name="nowplaying_display_title">Tùy chọn hiển thị</string>
+    <string name="nowplaying_expand_dialog">Mở rộng hộp thoại</string>
+    <string name="nowplaying_expand_dialog_summary">Mở rộng hộp thoại Đang phát</string>
+    <string name="nowplaying_icon_size_summary">Điều chỉnh kích thước biểu tượng</string>
+    <string name="nowplaying_icon_size_title">Kích thước biểu tượng</string>
+    <string name="nowplaying_icon_style_summary">Chọn biểu tượng sẽ hiển thị</string>
+    <string name="nowplaying_icon_style_title">Kiểu biểu tượng</string>
+    <string name="nowplaying_info_summary">Đang phát hiển thị tên bài hát và nghệ sĩ trên màn hình khóa và Always-On Display. Tự hiện khi phát nhạc và ẩn khi dừng. Có thể chỉnh vị trí từ trên xuống dưới.</string>
+    <string name="nowplaying_lyrics_mode_summary">Hiện lời bài hát đồng bộ thay cho tên bài và biểu tượng</string>
+    <string name="nowplaying_lyrics_mode_title">Chế độ lời bài hát</string>
+    <string name="nowplaying_show_on_aod_summary">Hiện thông tin nhạc trên Ambient Display</string>
+    <string name="nowplaying_show_on_aod_title">Hiện trên Always-On Display</string>
+    <string name="nowplaying_show_on_lockscreen_summary">Hiện thông tin nhạc khi thiết bị đang khóa</string>
+    <string name="nowplaying_show_on_lockscreen_title">Hiện trên màn hình khóa</string>
+    <string name="nowplaying_summary">Hiện thông tin nhạc đang phát trên màn hình khóa và AOD</string>
+    <string name="nowplaying_title">Đang phát</string>
+    <string name="nowplaying_track_text_size_summary">Cỡ chữ tên bài hát</string>
+    <string name="nowplaying_track_text_size_title">Cỡ chữ tên bài</string>
+    <string name="nowplaying_vertical_position_summary">Chỉnh vị trí từ trên xuống dưới màn hình</string>
+    <string name="nowplaying_vertical_position_title">Khoảng đệm trên</string>
+    <string name="pulse_bar_count_summary">Đặt số cột sóng nhạc hiển thị</string>
+    <string name="pulse_bar_count_title">Số lượng cột</string>
+    <string name="pulse_bar_count_units">cột</string>
+    <string name="pulse_bass_haptics_always">Bất cứ khi nào đang phát nhạc</string>
+    <string name="pulse_bass_haptics_none">Không rung nhẹ theo nhịp bass mạnh</string>
+    <string name="pulse_bass_haptics_running">Chỉ khi đang hiện sóng nhạc</string>
+    <string name="pulse_bass_haptics_title">Rung theo bass</string>
+    <string name="pulse_capture_mode_amplitude">Biên độ (Dạng sóng)</string>
+    <string name="pulse_capture_mode_fft">FFT (Tần số)</string>
+    <string name="pulse_capture_mode_title">Chế độ thu âm thanh</string>
+    <string name="pulse_color">Màu sóng nhạc</string>
+    <string name="pulse_color_accent">Màu nhấn</string>
+    <string name="pulse_color_album">Bìa album</string>
+    <string name="pulse_color_lavalamp">Lavalamp</string>
+    <string name="pulse_height_multiplier_summary">Chỉnh chiều cao sóng nhạc</string>
+    <string name="pulse_height_multiplier_title">Chiều cao Pulse</string>
+    <string name="pulse_renderer">Kiểu sóng nhạc</string>
+    <string name="pulse_renderer_dot_wave">Sóng chấm</string>
+    <string name="pulse_renderer_fading">Khối mờ dần</string>
+    <string name="pulse_renderer_matrix">Ma trận</string>
+    <string name="pulse_renderer_minimal_wave">Sóng tối giản</string>
+    <string name="pulse_renderer_neon_glow">Đèn Neon</string>
+    <string name="pulse_renderer_particle">Hạt sáng</string>
+    <string name="pulse_renderer_retro_vu_meter">Đồng hồ VU cổ điển</string>
+    <string name="pulse_renderer_solid">Đường liền nét</string>
+    <string name="pulse_renderer_sparkle">Lấp lánh</string>
+    <string name="pulse_renderer_waveform">Dạng sóng</string>
+    <string name="pulse_rounded_bars_summary">Bo tròn góc các cột sóng nhạc</string>
+    <string name="pulse_rounded_bars_title">Cột bo tròn</string>
+    <string name="pulse_settings_summary">Hiện biểu đồ sóng nhạc trên màn hình khóa khi phát nhạc</string>
+    <string name="pulse_settings_title">Sóng nhạc Pulse</string>
+    <string name="pulse_show_on_ambient_summary">Hiện sóng nhạc trên Always-On Display và Ambient Display. Tắt để chỉ hiện trên màn hình khóa.</string>
+    <string name="pulse_show_on_ambient_title">Hiện trên Ambient Display</string>
+    <string name="qr_scanner">Quét mã QR</string>
+    <string name="qs_clock_title">Đồng hồ</string>
+    <string name="ringer">Chuông báo</string>
+    <string name="show_on_aod_summary">Hiện bìa nhạc trên Always-On Display</string>
+    <string name="show_on_aod_title">Hiện trên AOD</string>
+    <string name="status_bar_date_none">Đã ẩn</string>
+    <string name="theme_customization_lock_clock_title">Mặt đồng hồ</string>
+    <string name="torch">Đèn pin</string>
+    <string name="udfps_animation_offset_summary">Chỉnh vị trí dọc của hiệu ứng vân tay</string>
+    <string name="udfps_animation_offset_title">Độ lệch hiệu ứng UDFPS</string>
+    <string name="udfps_animation_size_summary">Chỉnh kích thước hiệu ứng vân tay</string>
+    <string name="udfps_animation_size_title">Kích thước hiệu ứng UDFPS</string>
+    <string name="udfps_cust_summary">Tùy chỉnh biểu tượng và hiệu ứng vân tay</string>
+    <string name="udfps_cust_title">Biểu tượng &amp; hiệu ứng UDFPS</string>
+    <string name="udfps_custom_footer_text">Hãy chọn một biểu tượng có sẵn trước khi đổi hoặc áp dụng biểu tượng tùy chỉnh. Sau khi khởi động lại máy, hãy khởi động lại SystemUI một lần nếu gặp lỗi mất biểu tượng.</string>
+    <string name="udfps_custom_icon_select_summary">Chọn ảnh từ thư viện</string>
+    <string name="udfps_custom_icon_select_title">Chọn biểu tượng tùy chỉnh</string>
+    <string name="udfps_custom_title">Tùy chỉnh UDFPS</string>
+    <string name="udfps_icon_aod_summary">Dùng biểu tượng UDFPS tùy chỉnh trên Always-On Display</string>
+    <string name="udfps_icon_aod_title">Biểu tượng UDFPS trên AOD</string>
+    <string name="udfps_icon_picker_summary">Chọn biểu tượng vân tay yêu thích</string>
+    <string name="udfps_icon_picker_title">Biểu tượng UDFPS có sẵn</string>
+    <string name="udfps_icon_type_title">Loại biểu tượng</string>
+    <string name="udfps_recog_animation_effect_summary">Chọn hiệu ứng hoạt ảnh</string>
+    <string name="udfps_recog_animation_effect_title">Hiệu ứng UDFPS tùy chỉnh</string>
+    <string name="wallet">Ví</string>
+    <string name="weather">Thời tiết</string>
+    <string name="weather_settings_summary">Cài đặt gói biểu tượng và dịch vụ thời tiết</string>
+    <string name="weather_settings_title">Cài đặt thời tiết</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="lockscreen_weather_enabled_info">Cần cấu hình dịch vụ thời tiết tùy chỉnh và tắt Smartspace</string>
+    <string name="systemui_restart_title">Cần khởi động lại SystemUI</string>
+    <string name="systemui_restart_message">Cần khởi động lại SystemUI để áp dụng thay đổi. Khởi động lại ngay?</string>
+    <string name="systemui_restart_yes">Có</string>
+    <string name="systemui_restart_not_now">Để sau</string>
+    <string name="udfps_custom_icon_selected">Đã áp dụng biểu tượng tùy chỉnh</string>
+    <string name="udfps_custom_icon_save_failed">Không thể lưu biểu tượng vân tay đã chọn.</string>
+    <string name="depthwall_clear_subject_confirm_message">Thao tác này sẽ xóa ảnh chủ thể hình nền chiều sâu hiện tại. Tiếp tục?</string>
+    <string name="systemui_restart_process">Đang khởi động lại SystemUI để áp dụng thay đổi…</string>
+</resources>
