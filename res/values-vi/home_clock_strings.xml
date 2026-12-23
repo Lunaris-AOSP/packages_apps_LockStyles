@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="home_clock_title">Dùng trên màn hình chính</string>
+    <string name="home_clock_summary">Hiện đồng hồ này trên hình nền, phía sau Glance, widget và biểu tượng. Khả dụng với trình khởi chạy Lunaris.</string>
+    <string name="home_clock_use_small">Dùng đồng hồ nhỏ</string>
+    <string name="home_clock_use_small_summary">Dùng bố cục Đồng hồ động cỡ nhỏ trên màn hình chính.</string>
+    <string name="home_clock_main_page_only">Chỉ trang chính</string>
+    <string name="home_clock_main_page_only_summary">Chỉ hiện đồng hồ ở trang màn hình chính và ẩn khi vuốt sang trang khác.</string>
+    <string name="home_clock_adjust">Xem trước đồng hồ màn hình chính</string>
+    <string name="home_clock_size">Kích thước đồng hồ màn hình chính</string>
+    <string name="home_clock_vertical">Vị trí dọc</string>
+    <string name="home_clock_horizontal">Vị trí ngang</string>
+    <string name="home_clock_match_lock">Khớp kích thước và vị trí màn hình khóa</string>
+    <string name="home_clock_edit_fullscreen">Chạm để chỉnh toàn màn hình</string>
+    <string name="home_clock_editor_hint">Kéo để di chuyển. Kéo góc hoặc chụm hai ngón để đổi cỡ.</string>
+    <string name="home_clock_editor_values">%1$d%% · X %2$d dp · Y %3$d dp</string>
+    <string name="home_clock_editor_done">Xong</string>
+</resources>

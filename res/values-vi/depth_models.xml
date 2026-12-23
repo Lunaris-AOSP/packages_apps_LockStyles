@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <!-- HTTPS directory containing the four raw files from the models repository. -->
+    <string name="depth_wallpaper_models_title">Mô hình hình nền chiều sâu</string>
+    <string name="models_downloading">Đang tải mô hình</string>
+    <string name="models_ready">Khả dụng ngoại tuyến</string>
+    <string name="models_offline">Bộ nhớ mô hình ngoại tuyến</string>
+    <string name="models_size">%1$s / %2$s · %3$s</string>
+    <string name="models_download">Tải tất cả mô hình</string>
+    <string name="models_delete">Xóa mô hình đã tải</string>
+</resources>
