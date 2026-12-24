@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_widget_browse">Xem trước, thêm và sắp xếp widget từ ứng dụng của bạn</string>
+    <string name="app_widget_show">Hiện widget ứng dụng</string>
+    <string name="app_widget_picker_summary">Chọn widget để thêm vào màn hình khóa.</string>
+    <string name="app_widget_search">Tìm ứng dụng và widget</string>
+    <string name="app_widget_count">Widget: %1$d</string>
+    <string name="app_widget_dimensions">%1$d × %2$d</string>
+    <string name="app_widget_no_results">Không có ứng dụng hoặc widget phù hợp</string>
+    <string name="app_widget_no_preview">Không có bản xem trước</string>
+    <string name="app_widget_back">Quay lại danh sách widget</string>
+    <string name="app_widget_close">Đóng widget ứng dụng</string>
+</resources>

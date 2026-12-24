@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="extra_info_title">Widget thông tin bổ sung</string>
+    <string name="extra_info_summary">Chọn mẫu ClockMorph theo hàng hoặc đặt tối đa 5 widget bất kỳ đâu trên màn hình khóa. Thay thế widget thông tin thiết bị khi bật.</string>
+    <string name="extra_info_blur">Làm mờ nền widget</string>
+    <string name="extra_info_blur_summary">Làm mờ hình nền phía sau thẻ widget</string>
+    <string name="extra_info_preview">Xem trước widget · dữ liệu mẫu</string>
+    <string name="extra_info_empty">Chọn widget cho hàng bất kỳ để bắt đầu</string>
+    <string name="extra_info_capacity">Số ô mỗi hàng</string>
+    <string name="extra_info_slots">%1$d ô</string>
+    <string name="extra_info_layout_hint">Widget nhỏ chiếm 1 ô, widget rộng chiếm 2 ô và widget dòng đơn chiếm cả hàng. Hãy gỡ bớt widget trước khi giảm hàng đang đầy từ 5 xuống 4 ô.</string>
+    <string name="extra_info_row">Hàng %1$d · %2$d/%3$d ô</string>
+    <string name="extra_info_choose">Chọn widget</string>
+    <string name="extra_info_move_before">Chuyển lên trước</string>
+    <string name="extra_info_move_after">Chuyển ra sau</string>
+    <string name="extra_info_remove">Gỡ %1$s</string>
+    <string name="extra_info_picker_hint">Chạm một mẫu để thêm vào hàng này. Chạm mẫu đã chọn để gỡ. Mẫu không đủ chỗ sẽ bị làm mờ.</string>
+    <string name="extra_info_selected">Đã chọn ở hàng %1$d</string>
+    <string name="extra_info_mode">Cách đặt</string>
+    <string name="extra_info_mode_rows">Hai hàng</string>
+    <string name="extra_info_mode_independent">Tự do</string>
+    <string name="extra_info_independent_hint">Đặt tối đa 5 widget ở bất kỳ đâu, kể cả đè lên đồng hồ. Đồng hồ, thông báo và thành phần khác giữ nguyên vị trí. Bố cục hai hàng được lưu riêng.</string>
+    <string name="extra_info_edit_positions">Chỉnh vị trí và kích thước widget</string>
+    <string name="extra_info_editor_title">Sắp xếp widget</string>
+    <string name="extra_info_editor_hint">Kéo widget để di chuyển. Chọn một widget bên dưới để chỉnh cỡ, vị trí hoặc gỡ bỏ. Xem trước dùng dữ liệu mẫu.</string>
+    <string name="extra_info_widget_count">%1$d / %2$d widget</string>
+    <string name="extra_info_add_widget">Thêm widget</string>
+    <string name="extra_info_limit">Tối đa 5 widget</string>
+    <string name="extra_info_save">Lưu</string>
+    <string name="extra_info_size">Kích thước</string>
+    <string name="extra_info_horizontal">Ngang</string>
+    <string name="extra_info_vertical">Dọc</string>
+    <string name="extra_info_front">Đưa lên trước</string>
+    <string name="extra_info_select_hint">Thêm widget rồi kéo tới bất kỳ đâu trên bản xem trước.</string>
+    <string name="extra_info_picker_independent_hint">Chọn mẫu để thêm vào xem trước. Có thể đặt tối đa 5 widget tự do.</string>
+    <string name="extra_info_small_clock_title">Bố cục riêng cho đồng hồ nhỏ</string>
+    <string name="extra_info_small_clock_summary">Dùng widget và vị trí khác khi thông báo hoặc nhạc thu nhỏ đồng hồ. Widget sẽ trượt mượt giữa hai bố cục.</string>
+    <string name="extra_info_clock_large">Đồng hồ lớn</string>
+    <string name="extra_info_clock_small">Đồng hồ nhỏ</string>
+    <string name="extra_info_large_clock_hint">Hiện khi không có thông báo hoặc nhạc trên màn hình khóa.</string>
+    <string name="extra_info_small_clock_hint">Hiện khi thông báo hoặc nhạc làm đồng hồ thu nhỏ. Widget trùng nhau sẽ tự di chuyển; các widget khác mờ dần.</string>
+    <string name="extra_info_small_clock_unsupported">Kiểu đồng hồ này không có cỡ nhỏ nên chỉ dùng bố cục lớn. Bật Đồng hồ động hoặc dùng đồng hồ mặc định để hiển thị bố cục này.</string>
+    <string name="extra_info_edit_large">Sửa bố cục đồng hồ lớn</string>
+    <string name="extra_info_edit_small">Sửa bố cục đồng hồ nhỏ</string>
+    <string name="extra_info_copy_large">Chép bố cục đồng hồ lớn</string>
+</resources>

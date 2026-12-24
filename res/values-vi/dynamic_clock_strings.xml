@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="dynamic_clock_title">Đồng hồ động</string>
+    <string name="dynamic_clock_summary">Hiện đồng hồ nhỏ khi có thông báo và phóng to khi đã xóa hết thông báo</string>
+    <string name="dynamic_clock_small_title">Đồng hồ nhỏ</string>
+    <string name="dynamic_clock_large_title">Đồng hồ lớn</string>
+    <string name="dynamic_clock_small_summary">Bố cục hiển thị khi có thông báo trên màn hình khóa</string>
+    <string name="dynamic_clock_use_big">Dùng đồng hồ lớn</string>
+    <string name="dynamic_clock_use_big_summary">Sao chép đồng hồ lớn cùng vị trí rồi chỉnh kích thước hoặc kéo giãn. Các chữ số khớp nhau sẽ co giãn mượt khi thông báo thay đổi.</string>
+    <string name="dynamic_clock_large_summary">Bố cục hiển thị khi không có thông báo trên màn hình khóa</string>
+    <string name="dynamic_clock_edit">Sửa bố cục</string>
+    <string name="dynamic_clock_aod_summary">Khi bật Đồng hồ động, lưu thiết kế đồng hồ lớn sẽ tự chọn nó trong Clock Maker chính để bạn chỉnh bố cục AOD.</string>
+    <string name="dynamic_clock_small_maker">Clock Maker cỡ nhỏ</string>
+    <string name="dynamic_clock_large_maker">Clock Maker cỡ lớn</string>
+    <string name="dynamic_clock_import_font">Nhập phông chữ</string>
+    <string name="dynamic_clock_font_failed">Không thể nhập phông chữ này</string>
+    <string name="dynamic_clock_save_failed">Không thể lưu bố cục đồng hồ</string>
+    <string name="dynamic_clock_base_title">Đồng hồ chính và AOD</string>
+</resources>

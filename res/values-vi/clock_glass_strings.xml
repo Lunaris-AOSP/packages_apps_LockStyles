@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="clock_glass_material">Kính lỏng (Liquid glass)</string>
+    <string name="clock_glass_date_material">Kính lỏng cho ngày</string>
+    <string name="clock_glass_tint_help">Hiệu ứng kính theo màu hình nền. Độ đục màu pha thêm màu chữ đã chọn. Ánh viền mềm chuyển từ trắng sang màu hình nền.</string>
+    <string name="clock_glass_blur_radius">Độ mờ kính</string>
+    <string name="clock_glass_glyph_blur">Độ mềm cạnh chữ</string>
+    <string name="clock_glass_tint_opacity">Độ đục màu</string>
+    <string name="clock_glass_contrast">Tăng tương phản</string>
+    <string name="clock_glass_rim_strength">Cường độ ánh viền</string>
+    <string name="clock_glass_rim_rotation">Góc xoay ánh viền</string>
+    <string name="clock_glass_soft_rim_strength">Cường độ viền mềm</string>
+    <string name="clock_glass_soft_rim_width">Độ rộng viền mềm</string>
+    <string name="clock_glass_soft_rim_tint">Màu viền mềm</string>
+    <string name="clock_glass_refraction">Cường độ khúc xạ</string>
+    <string name="clock_glass_refraction_width">Độ rộng khúc xạ</string>
+    <string name="clock_glass_chromatic">Quang sai màu</string>
+    <string name="clock_glass_shadow">Cường độ bóng kính</string>
+    <string name="clock_glass_rim_width">Độ dày viền</string>
+    <string name="clock_glass_black_border">Viền đen</string>
+    <string name="clock_glass_black_border_strength">Cường độ viền đen</string>
+    <string name="clock_glass_separate_clock">Tách khúc xạ và viền đồng hồ</string>
+    <string name="clock_glass_clock_refraction">Cường độ khúc xạ đồng hồ</string>
+    <string name="clock_glass_clock_refraction_width">Độ rộng khúc xạ đồng hồ</string>
+    <string name="clock_glass_clock_rim">Ánh viền đồng hồ</string>
+    <string name="clock_glass_separate_date">Tách hiệu ứng ngày</string>
+    <string name="clock_glass_separate_date_refraction">Tách khúc xạ và viền ngày</string>
+    <string name="clock_glass_date_refraction">Cường độ khúc xạ ngày</string>
+    <string name="clock_glass_date_refraction_width">Độ rộng khúc xạ ngày</string>
+    <string name="clock_glass_date_rim">Ánh viền ngày</string>
+    <string name="clock_glass_reset">Đặt lại hiệu ứng kính</string>
+</resources>
