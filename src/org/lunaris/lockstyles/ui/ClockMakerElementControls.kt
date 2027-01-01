@@ -113,6 +113,10 @@ internal fun ElementLayoutControls(
     TuningSlider(stringResource(R.string.custom_clock_rotation_title), element.rotation, -180..180, "°", 0) {
         onChange(element.copy(rotation = it))
     }
+    TuningSlider(stringResource(R.string.clock_tilt_x_title), element.tiltX,
+        -ClockElement.MAX_TILT..ClockElement.MAX_TILT, "°", 0) { onChange(element.copy(tiltX = it)) }
+    TuningSlider(stringResource(R.string.clock_tilt_y_title), element.tiltY,
+        -ClockElement.MAX_TILT..ClockElement.MAX_TILT, "°", 0) { onChange(element.copy(tiltY = it)) }
 }
 
 @Composable
